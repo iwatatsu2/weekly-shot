@@ -1,7 +1,7 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/react";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,6 +30,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-white text-gray-900">
+        <Script src="https://wellness-note.net/a/t.js" data-app="weekly-shot" strategy="afterInteractive" />
         <main className="flex-1">{children}</main>
         <footer className="border-t border-gray-200 bg-gray-50 px-4 py-6 text-center text-xs text-gray-500 leading-relaxed">
           <p>
@@ -44,7 +45,6 @@ export default function RootLayout({
             &copy; {new Date().getFullYear()} WeeklyShot by Dr. いわたつ
           </p>
         </footer>
-        <Analytics />
       </body>
     </html>
   );
