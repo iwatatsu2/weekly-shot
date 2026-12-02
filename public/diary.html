@@ -166,8 +166,8 @@ input:focus, select:focus { outline: none; border-color: #2563eb; box-shadow: 0 
         <div class="section" style="margin-top:.75rem;">
           <span class="label">薬剤</span>
           <select id="dose-med" onchange="updateDoseOptions()">
-            <option value="wegovy">ウゴービ（セマグルチド）</option>
-            <option value="zepbound">ゼップバウンド（チルゼパチド）</option>
+            <option value="wegovy">セマグルチド（週1回）</option>
+            <option value="zepbound">チルゼパチド（週1回）</option>
             <option value="other">その他</option>
           </select>
         </div>
@@ -207,7 +207,7 @@ input:focus, select:focus { outline: none; border-color: #2563eb; box-shadow: 0 
         </div>
       </div>
       <div class="profile-links">
-        <a href="https://driwatatsu.readdy.co" class="profile-link" target="_blank">
+        <a href="https://driwatatsu-hp.vercel.app" class="profile-link" target="_blank">
           <span class="link-icon">🏠</span>HP<span class="link-sub">プロフィール・実績</span>
         </a>
         <a href="https://note.com/dr_iwatatsu" class="profile-link" target="_blank">
@@ -584,7 +584,7 @@ function saveDose() {
 function renderDoseHistory() {
   var el = document.getElementById("dose-history");
   if (state.doseChanges.length === 0) { el.innerHTML = ""; return; }
-  var MED_LABELS = { wegovy: "ウゴービ", zepbound: "ゼップバウンド", other: "その他" };
+  var MED_LABELS = { wegovy: "セマグルチド", zepbound: "チルゼパチド", other: "その他" };
   var html = state.doseChanges.map(function(dc) {
     var d = new Date(dc.changed_date + "T00:00:00");
     var dateStr = (d.getMonth()+1) + "/" + d.getDate();

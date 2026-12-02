@@ -12,9 +12,9 @@ const TIMES = Array.from({ length: 48 }, (_, i) => {
   return `${h}:${m}`;
 });
 const MEDICATIONS = [
-  { value: "wegovy", label: "ウゴービ" },
-  { value: "zepbound", label: "ゼップバウンド" },
-  { value: "other_glp1", label: "その他GLP-1" },
+  { value: "wegovy", label: "セマグルチド（週1回）" },
+  { value: "zepbound", label: "チルゼパチド（週1回）" },
+  { value: "other_glp1", label: "その他の週1回注射" },
   { value: "unspecified", label: "未選択" },
 ];
 

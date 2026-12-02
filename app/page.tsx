@@ -70,16 +70,16 @@ export default function Home() {
           <h2 className="text-lg font-bold mb-4">対応薬剤</h2>
           <div className="flex justify-center gap-4">
             <div className="bg-blue-50 rounded-xl px-6 py-4">
-              <p className="font-semibold text-blue-700">ウゴービ</p>
-              <p className="text-xs text-blue-500 mt-1">セマグルチド</p>
+              <p className="font-semibold text-blue-700">セマグルチド</p>
+              <p className="text-xs text-blue-500 mt-1">週1回製剤</p>
             </div>
             <div className="bg-purple-50 rounded-xl px-6 py-4">
-              <p className="font-semibold text-purple-700">ゼップバウンド</p>
-              <p className="text-xs text-purple-500 mt-1">チルゼパチド</p>
+              <p className="font-semibold text-purple-700">チルゼパチド</p>
+              <p className="text-xs text-purple-500 mt-1">週1回製剤</p>
             </div>
           </div>
           <p className="text-xs text-gray-400 mt-3">
-            その他のGLP-1製剤にも対応しています
+            その他の週1回の注射にも対応しています（特定の製品を推奨するものではありません）
           </p>
         </div>
       </section>
@@ -107,7 +107,7 @@ export default function Home() {
               </div>
             </div>
             <div className="flex flex-col gap-2">
-              <a href="https://driwatatsu.readdy.co" target="_blank" rel="noopener noreferrer"
+              <a href="https://driwatatsu-hp.vercel.app" target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2.5 bg-gray-50 border border-gray-100 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100 transition-colors">
                 <span className="w-5 text-center">🏠</span>HP
                 <span className="ml-auto text-[.7rem] text-gray-400 font-normal">プロフィール・実績</span>

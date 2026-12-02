@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "WeeklyShot - GLP-1注射リマインダー",
   description:
-    "ウゴービ・ゼップバウンドの週1回注射を打ち忘れないLINEボット。完全無料・登録30秒・内分泌専門医監修。",
+    "週1回の注射（GLP-1受容体作動薬など）を打ち忘れないLINEボット。糖尿病・肥満症の治療に。完全無料・登録30秒・内分泌専門医監修。",
 };
 
 export default function RootLayout({
